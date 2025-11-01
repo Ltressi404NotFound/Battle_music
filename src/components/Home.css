@@ -1,0 +1,166 @@
+.home-container {
+    text-align: center;
+    padding: 50px 20px;
+    background-image: url('../components/image/karaoke1.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: #a09090;
+    font-family: monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .home-container h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: bounce 1s infinite alternate;
+  }
+  
+  .home-container p {
+    font-size: 20px;
+    margin-bottom: 40px;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .home-container h1 {
+      font-size: 36px;
+    }
+    .home-container p {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .home-container h1 {
+      font-size: 28px;
+    }
+    .home-container p {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+  }
+  
+  .karaoke-images {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .karaoke-images img {
+    width: 100px;
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .karaoke-images img {
+      width: 80px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .karaoke-images img {
+      width: 60px;
+    }
+  }
+  
+  /* Button fun */
+  .start-btn {
+    background-color: #fff;
+    color: #ff4d4d;
+    font-family: monospace;
+    border: none;
+    padding: 15px 30px;
+    font-size: 24px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+  }
+  
+  .start-btn:hover {
+    transform: scale(1.1) rotate(-5deg);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .start-btn {
+      padding: 12px 25px;
+      font-size: 20px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .start-btn {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  }
+  
+  /* Animations */
+  @keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-20px); }
+  }
+  
+  @keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+  }
+  
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  .notes-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  
+  .note {
+    position: absolute;
+    font-size: 30px;
+    color: aquamarine;
+    animation: fall 5s linear infinite;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .note {
+      font-size: 24px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .note {
+      font-size: 18px;
+    }
+  }
+  
+  .note:nth-child(1) { left: 10%; animation-delay: 0s; }
+  .note:nth-child(2) { left: 30%; animation-delay: 1s; }
+  .note:nth-child(3) { left: 50%; animation-delay: 2s; }
+  .note:nth-child(4) { left: 70%; animation-delay: 3s; }
+  .note:nth-child(5) { left: 90%; animation-delay: 4s; }
+  
+  @keyframes fall {
+    0% { top: -50px; transform: rotate(0deg); opacity: 1; }
+    100% { top: 110%; transform: rotate(360deg); opacity: 0; }
+  }

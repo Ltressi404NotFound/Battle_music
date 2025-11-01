@@ -1,0 +1,70 @@
+.options-container {
+    text-align: center;
+    min-height: 100vh;
+    padding: 50px 20px;
+    background-image: url('../components/image/karaoke1.jpg');
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .options-container h1 {
+    font-size: 48px;
+    margin-bottom: 50px;
+    animation: bounce 1s infinite alternate;
+  }
+  
+  .buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .option-btn {
+    padding: 20px;
+    font-size: 24px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: #fff;
+    color: #ff4d4d;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+  }
+  
+  .option-btn:hover {
+    transform: scale(1.1) rotate(-5deg);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+  }
+  
+  /* Animations */
+  @keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-20px); }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .options-container h1 {
+      font-size: 36px;
+    }
+    .option-btn {
+      padding: 16px;
+      font-size: 20px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .options-container h1 {
+      font-size: 28px;
+    }
+    .option-btn {
+      padding: 12px;
+      font-size: 16px;
+    }
+  }

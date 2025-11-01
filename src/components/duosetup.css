@@ -1,0 +1,95 @@
+.duo-setup {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff4da6, #ffb84d);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    animation: heartbeat 1.5s infinite;
+  }
+  
+  .subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+  }
+  
+  .duo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 90%;
+    max-width: 400px;
+  }
+  
+  .duo-form input {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    outline: none;
+  }
+  
+  .start-btn {
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    background-color: white;
+    color: #ff4da6;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .start-btn:hover {
+    background-color: #ff4da6;
+    color: white;
+    transform: scale(1.05);
+  }
+  
+  .invite-section {
+    background-color: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+  
+  .invite-link {
+    background-color: white;
+    color: #ff4da6;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    word-break: break-all;
+  }
+  
+  .copy-btn {
+    background-color: white;
+    color: #ff4da6;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .copy-btn:hover {
+    transform: scale(1.1);
+  }
+  
+  /* animation cœur */
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
